@@ -1,0 +1,329 @@
+
+<html>
+    <head>
+        <title>VoxVision | AI powered Attendance System</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='css/style.css') }}" >
+        <link rel="icon" type="image/png" href="{{url_for('static',filename='img/logo.png') }}" >
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        
+    </head>
+
+    <body>
+        
+        <nav class="navbar">
+            <div class="logo">
+                <img src="{{url_for('static',filename='img/logo.png')}}" style="height:32px" alt="VoxVision Logo">
+                <div class="logo-text">VoxVision</div>
+            </div>
+
+
+            <div class="nav-links">
+                <a href="#">Home</a>
+                <a href="#features">Features</a>
+                <a href="#journey">Journey</a>
+                <a href="#tech">Tech Stack</a>
+            </div>
+
+
+            <div class="nav_cta">
+                <a href="http://localhost:8501/" class="btn-pill">
+                    Start AI Attendance
+                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" aria-hidden="true" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.25 3.75H19.5a.75.75 0 0 1 .75.75v11.25a.75.75 0 0 1-1.5 0V6.31L5.03 20.03a.75.75 0 0 1-1.06-1.06L17.69 5.25H8.25a.75.75 0 0 1 0-1.5Z" clip-rule="evenodd"></path></svg>
+                </a>
+            </div>
+        </nav>
+
+
+        <header class="hero">
+            <div class="badge">
+                Introducing VoxVision AI
+            </div>
+
+            <h1>Smarter <br>Attendance <span>Starts Here</span></h1>
+
+            <p>Combining computer vision and voice biometrics to deliver intelligent, secure, and effortless attendance tracking.</p>
+
+            <div class="hero-actions">
+
+                <a href="http://localhost:8501/" class="btn-cta">
+                    Start AI Attendance
+                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" aria-hidden="true" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M8.25 3.75H19.5a.75.75 0 0 1 .75.75v11.25a.75.75 0 0 1-1.5 0V6.31L5.03 20.03a.75.75 0 0 1-1.06-1.06L17.69 5.25H8.25a.75.75 0 0 1 0-1.5Z" clip-rule="evenodd"></path></svg>
+                </a>
+                
+                <a href="journey" class="link-action">Explore Journey</a>
+            </div>
+
+            <div class="floating-card card-left">
+                <div class="card-img">
+                    <img src="{{url_for('static',filename='img/demo/voxvision attendance records page.png')}}" alt="landing img 1">
+                </div>
+
+            </div>
+
+
+            <div class="floating-card card-right">
+                <div class="card-img">
+                    <img src="{{url_for('static',filename='img/demo/voxvision title page.png')}}" alt="landing img 2">
+                </div>
+
+            </div>
+        </header>
+
+
+
+    <section id="features" class="features">
+
+        <h2>Innovative Features</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="f-icon-box">📸</div>
+                <h3>AI Face Analysis</h3>
+                <p>
+                    Intelligent neural networks accurately detect and recognize student faces from a single photograph, delivering seamless attendance management.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="f-icon-box">🎙️</div>
+                <h3>Voice ID</h3>
+                <p>
+                    Our advanced voice biometric technology analyzes each student's spoken response and matches it with securely stored voice patterns for real-time identification.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <div class="f-icon-box">📱</div>
+                <h3>QR-Driven Roster</h3>
+                <p>
+                    Streamline course registration with automatically generated QR codes, ensuring instant enrollment and hassle-free data management.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="journey" class="teacher-flow">
+        <div class="flow-container">
+            <div class="section-tag" style="text-align: center; margin-bottom: 40px; display: block">---Workflow---</div>
+            <h2 style="text-align: center; font-size: 3.5rem; margin-bottom: 80px;">The Teachers Journey</h2>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 01</div>
+                    <h3>Secure Login</h3>
+                    <p>
+                        Experience seamless and secure access through our advanced authentication portal, featuring encrypted data protection and cross-device synchronization.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision teacher login page.png')}}" alt="flow image">
+                </div>
+            </div>
+
+             <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 02</div>
+                    <h3>Interactive Dashboard</h3>
+                    <p>
+                        Experience effortless academic management with a centralized interface for handling subjects, attendance records, and student databases.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision take attendance page.png')}}" alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 03</div>
+                    <h3>Course Management</h3>
+                    <p>
+                        Simplify subject creation with an intuitive setup process. Enter a subject name, and VoxVision automatically configures the tools required for attendance management.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision create new subject course page.png')}}" alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 04</div>
+                    <h3>FaceID Attendance</h3>
+                    <p>
+                        Powered by advanced computer vision, VoxVision scans the classroom and accurately identifies all students from a single image in milliseconds.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision face attendance page.png')}}" alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 05</div>
+                    <h3>VoiceID Attendance</h3>
+                    <p>
+                        Transform traditional roll-call with advanced voice recognition technology that analyzes individual student responses and verifies their unique vocal signatures.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision voice attendance page.png')}}" alt="flow image">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 06</div>
+                    <h3>Actionable Records</h3>
+                    <p>
+                        Take complete control of attendance history with detailed logs, confidence insights, downloadable CSV reports, and long-term tracking.
+                    </p>
+                </div>
+                <div class="flow-image">
+                    <img src="{{url_for('static',filename='img/demo/voxvision attendance records page.png')}}" alt="flow image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="tech" class="tech-stack">
+        <div class="section-tag">---Our Backend---</div>
+        <h2>Advanced Tech Stack</h2>
+
+
+        <div class="tech-grid">
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">⚡</div>
+                    <h4>Streamlit & Flask</h4>
+                    <p>Reactive frontend architecture paired with a robust Flask landing layer.</p>
+                    <span class="tech-tag">Platform</span>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">👁️</div>
+                    <h4>Face Registration</h4>
+                    <p>Leveraging FaceRecognition on Dlib for high-fidelity face biometrics.</p>
+                    <span class="tech-tag">Vision AI</span>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">🎙️</div>
+                    <h4>Voice Embeddings</h4>
+                    <p>Utilizing Resemblyzer and Librosa for unique student voice signatures.</p>
+                    <span class="tech-tag">Audio AI</span>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">☁️</div>
+                    <h4>Supabase Cloud</h4>
+                    <p>Real-time PostgreSQL infrastructure with secure auth and sync.</p>
+                    <span class="tech-tag">Storage</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="purple-section">
+        <h2>Ready to upgrade your classroom?</h2>
+        <p>Transform classroom attendance with VoxVision – the next-generation AI-powered system designed to make educators work simpler and faster.</p>
+
+        <a href="http://localhost:8501/" class="btn-white">Start AI Attendance Now</a>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <img src="{{url_for('static',filename='img/logo.svg')}}" style="height:32px" alt="VoxVision Logo">
+                    <div class="logo-text">VoxVision</div>
+                </div> 
+
+                <p>
+                    Experience smarter, faster, and more secure attendance tracking. Step into the future of education with VoxVision AI.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+                <h4>Products</h4>
+                <ul>
+                    <li>
+                        <a href="#features">AI Attendance</a>
+                    </li>
+
+                    <li>
+                        <a href="#features">Smart Roster</a>
+                    </li>
+
+                    <li>
+                        <a href="#tech">Tech Stack</a>
+                    </li>
+
+                </ul>
+            </div>
+
+
+            <div class="footer-links">
+                <h4>Experience</h4>
+                <ul>
+                    <li>
+                        <a href="#journey">Teacher Journey</a>
+                    </li>
+
+                    <li>
+                        <a href="#features">Voice ID Roll-call</a>
+                    </li>
+
+                    <li>
+                        <a href="#features">Face ID scan</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li>
+                        <a href="#">About us</a>
+                    </li>
+
+                    <li>
+                        <a href="#features">How it works</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Privacy Policy</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Terms of use</a>
+                    </li>
+                </ul>
+            </div>
+
+            
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>&copy; 2026VoxVision AI. Built with  ❤️for educators everywhere.</p>
+        </div>
+
+    </footer>
+
+
+    </body>
+</html>
